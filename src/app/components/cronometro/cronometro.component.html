@@ -1,0 +1,17 @@
+<div class="contenedor-principal">
+  <h1>TRABAJO CON OBSERVABLE FRIO</h1>
+  
+  <div class="card-cronometro">
+    <h2>Mi Cronómetro observable</h2>
+    
+    <div class="display-numero">
+      {{ contador() }}
+    </div>
+
+    <div class="botones">
+      <button (click)="iniciar()">empezar</button>
+      <button (click)="parar()">parar</button>
+      <button (click)="reiniciar()">reiniciar</button>
+    </div>
+  </div>
+</div>
